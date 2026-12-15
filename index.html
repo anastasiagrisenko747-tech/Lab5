@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Интерактивный брендбук туристического бренда города Калининграда">
+<title>Калининград — ближе, чем кажется</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Калининград — на главную"><span class="brand-mark">К<span>·</span></span><span class="brand-name">КАЛИНИНГРАД<small>ТУРИСТИЧЕСКИЙ БРЕНД</small></span></a>
+  <nav class="main-nav" aria-label="Основная навигация"><a href="#idea">Идея</a><a href="#identity">Айдентика</a><a href="#system">Система</a><a href="#carriers">Носители</a><a href="#summary">Итог</a></nav>
+  <button class="top-action" id="printTop" type="button">Сохранить PDF <span>↗</span></button>
+</header>
+<main id="top">
+<section class="hero page-wrap">
+  <div class="hero-meta"><span><i class="live-dot"></i> МАРШРУТ НАЧИНАЕТСЯ ЗДЕСЬ</span><span>54°42′ С. Ш. / 20°30′ В. Д.</span></div>
+  <div class="hero-main">
+    <div class="hero-copy"><p class="eyebrow">РОССИЯ · БАЛТИЙСКОЕ МОРЕ</p><h1>Калининград.<br><em>Ближе, чем кажется.</em></h1><p class="hero-lead">Город, в котором хочется свернуть с привычного маршрута — и остаться подольше.</p><a class="text-link" href="#idea">ОТКРЫТЬ ГОРОД <span>↓</span></a></div>
+    <div class="hero-visual" aria-label="Графический образ города и Балтийского побережья"><div class="visual-top"><span>DESTINATION<br>IDENTITY / 2026</span><span>01 — 04</span></div><div class="sun"></div><div class="route route-one"></div><div class="route route-two"></div><div class="route route-three"></div><div class="visual-arch"><div class="arch-inner"></div></div><div class="visual-stamp">39<br><small>KGD</small></div><div class="visual-bottom"><span>МОРЕ / ГОРОД / ИСТОРИЯ</span><span>ОТКРОЙ СВОЙ КАЛИНИНГРАД ↗</span></div></div>
+  </div>
+  <div class="hero-bottom"><span>ГОРОД С ХАРАКТЕРОМ</span><span>БАЛТИЙСКОЕ НАСТРОЕНИЕ</span><span>НОВЫЕ ВПЕЧАТЛЕНИЯ</span></div>
+</section>
+
+<section class="section page-wrap" id="idea">
+  <div class="section-label"><span>01 / ПЛАТФОРМА БРЕНДА</span><span>BRAND IDEA</span></div>
+  <div class="idea-grid"><h2>Город,<br>который<br><em>открывается.</em></h2><div class="idea-text"><p class="lead">Калининград — это не только точка на карте Балтийского побережья. Это город неожиданных сочетаний, где европейская архитектура соседствует с современным ритмом, а прогулка по старым улицам может привести к совершенно новому открытию.</p><p>Туристический бренд предлагает смотреть на Калининград как на пространство личных маршрутов. Здесь каждый находит свой повод приехать: история и культура, море и природа, гастрономия, городские события или просто возможность сменить привычную обстановку.</p><p>Визуальная концепция строится на ясной типографике, свободном пространстве, контрастных цветовых акцентах и графическом мотиве маршрута. Она передаёт открытость города и приглашает исследовать его в собственном темпе.</p><div class="idea-tags"><span>ИССЛЕДОВАТЬ</span><span>ЧУВСТВОВАТЬ</span><span>ВОЗВРАЩАТЬСЯ</span></div></div></div>
+  <div class="platform-grid"><article><span>МИССИЯ</span><h3>Открывать город заново</h3><p>Сформировать цельный и привлекательный образ Калининграда, вдохновляющий на путешествие и знакомство с его разнообразием.</p></article><article><span>АУДИТОРИЯ</span><h3>Любознательные путешественники</h3><p>Молодые взрослые, пары, семьи и самостоятельные туристы, которым интересны культура, архитектура, гастрономия, природа и новые впечатления.</p></article><article><span>ХАРАКТЕР</span><h3>Открытый. Свободный. Самобытный.</h3><p>Бренд говорит дружелюбно и уверенно, не перегружает деталями и оставляет пространство для личного открытия.</p></article></div>
+</section>
+
+<section class="section editor-section" id="identity"><div class="page-wrap">
+  <div class="section-label"><span>02 / КОНСТРУКТОР БРЕНДА</span><span>EDIT YOUR BRAND</span></div>
+  <div class="section-heading"><h2>Настрой<br><em>свою историю.</em></h2><p>Измени основные формулировки — они сразу обновятся в примерах фирменных носителей и итоговой сводке.</p></div>
+  <div class="editor-grid"><form class="editor-card" id="brandForm">
+    <div class="card-caption">РЕДАКТИРУЕМЫЕ ПАРАМЕТРЫ <span>● LIVE</span></div>
+    <label for="brandName">Название бренда</label><input id="brandName" maxlength="50" value="КАЛИНИНГРАД" required aria-describedby="requiredHint">
+    <label for="brandSlogan">Слоган</label><input id="brandSlogan" maxlength="90" value="Ближе, чем кажется." required aria-describedby="requiredHint">
+    <label for="brandDescription">Описание бренда</label><textarea id="brandDescription" rows="4" maxlength="500">Калининград — город неожиданных маршрутов, балтийского настроения и историй, которые хочется открывать.</textarea>
+    <label for="brandAudience">Целевая аудитория</label><textarea id="brandAudience" rows="3" maxlength="300">Любознательные путешественники, пары, семьи и самостоятельные туристы, интересующиеся культурой, архитектурой, гастрономией и природой.</textarea>
+    <label for="brandMission">Цель бренда</label><textarea id="brandMission" rows="3" maxlength="300">Создать современный узнаваемый образ Калининграда и повысить интерес к городу как к направлению для разнообразного отдыха.</textarea>
+    <label for="brandCharacter">Характер бренда</label><input id="brandCharacter" maxlength="150" value="Открытый · свободный · самобытный">
+    <p class="field-hint" id="requiredHint">Название и слоган обязательны. Если оставить поле пустым, браузер попросит заполнить его.</p><button class="primary-button form-submit" type="submit">Применить изменения <span>↗</span></button><p class="save-status" id="saveStatus" role="status" aria-live="polite">Черновик хранится только в этом браузере и не отправляется на сервер.</p>
+  </form><div class="identity-card"><div class="identity-card-top"><span>ВИЗУАЛЬНАЯ ПЛАТФОРМА / KGD</span><span>2026</span></div><div class="identity-bigmark">К<span>·</span></div><div class="identity-rule"></div><p class="identity-overline">DISCOVER YOUR OWN ROUTE</p><h3 data-bind="name">КАЛИНИНГРАД</h3><p class="identity-slogan" data-bind="slogan">Ближе, чем кажется.</p><p class="identity-description" data-bind="description">Калининград — город неожиданных маршрутов, балтийского настроения и историй, которые хочется открывать.</p><div class="identity-card-bottom"><span>54°42′ N / 20°30′ E</span><span>↗</span></div></div></div>
+</div></section>
+
+<section class="section page-wrap" id="system"><div class="section-label"><span>03 / ВИЗУАЛЬНАЯ СИСТЕМА</span><span>VISUAL LANGUAGE</span></div>
+  <div class="section-heading"><h2>Простота,<br><em>которая запоминается.</em></h2><p>Выбери цветовую палитру и типографику. Изменения применяются ко всем макетам ниже.</p></div>
+  <div class="system-grid"><div class="system-controls"><div class="control-block"><div class="control-title"><span>ЦВЕТОВАЯ ПАЛИТРА</span><small>01 / 03</small></div>
+    <button class="palette-choice active" type="button" data-palette="coast" aria-pressed="true"><span class="palette-name">Балтийский минимализм</span><span class="swatches"><i style="--sw:#F4F2EC"></i><i style="--sw:#172B3A"></i><i style="--sw:#315F78"></i><i style="--sw:#D5A36A"></i><i style="--sw:#C66A4A"></i></span></button>
+    <button class="palette-choice" type="button" data-palette="stone" aria-pressed="false"><span class="palette-name">Городской камень</span><span class="swatches"><i style="--sw:#EAE7E0"></i><i style="--sw:#292D31"></i><i style="--sw:#69777B"></i><i style="--sw:#B7A58B"></i><i style="--sw:#9C5745"></i></span></button>
+    <button class="palette-choice" type="button" data-palette="sun" aria-pressed="false"><span class="palette-name">Янтарный свет</span><span class="swatches"><i style="--sw:#F6F0E4"></i><i style="--sw:#27313A"></i><i style="--sw:#D28B36"></i><i style="--sw:#668078"></i><i style="--sw:#B95D43"></i></span></button>
+  </div><div class="control-block type-controls"><div class="control-title"><span>ТИПОГРАФИКА</span><small>02 / 03</small></div><label for="fontChoice">Гарнитура</label><select id="fontChoice"><option value="manrope">Manrope — современная</option><option value="playfair">Playfair Display — акцентная</option><option value="dm">DM Sans — нейтральная</option></select><label for="fontSize">Размер демонстрационного текста <output id="fontSizeValue">52 px</output></label><input id="fontSize" type="range" min="30" max="72" step="2" value="52"><label for="sampleText">Текст для проверки</label><textarea id="sampleText" rows="2" maxlength="100">ОТКРОЙ СВОЙ ГОРОД</textarea></div></div>
+  <div class="type-preview"><div class="type-preview-head"><span>TYPE SPECIMEN</span><span>АБВ / ABC / 123</span></div><p id="typeSpecimen">ОТКРОЙ<br>СВОЙ ГОРОД</p><div class="type-preview-foot"><span>КИРИЛЛИЦА</span><span>0123456789</span><span>MANROPE / 2026</span></div></div></div>
+  <div class="palette-note"><span class="note-icon">i</span><p><b>Принцип использования:</b> основной светлый фон обеспечивает чистоту и читаемость, тёмный цвет задаёт структуру, синий передаёт ассоциацию с Балтийским морем, а тёплые акценты напоминают об архитектуре и янтаре.</p></div>
+</section>
+
+<section class="section carriers-section" id="carriers"><div class="page-wrap">
+  <div class="section-label"><span>04 / ФИРМЕННЫЕ НОСИТЕЛИ</span><span>BRAND APPLICATION</span></div>
+  <div class="section-heading"><h2>Одна идея —<br><em>разные форматы.</em></h2><p>Посмотри, как единая система работает на туристическом постере и карточке для социальных сетей. Переключи композицию, чтобы увидеть другой принцип расположения элементов.</p></div>
+  <div class="layout-switch"><span>КОМПОЗИЦИЯ</span><button class="layout-button active" type="button" data-layout="editorial" aria-pressed="true">01 / РЕДАКЦИОННАЯ</button><button class="layout-button" type="button" data-layout="dynamic" aria-pressed="false">02 / ДИНАМИЧНАЯ</button></div>
+  <div class="mockups" id="mockups"><article class="mockup-wrap"><div class="mockup-caption"><span>АФИША / ТУРИСТИЧЕСКИЙ ПОСТЕР</span><span>А2 · 420 × 594 ММ</span></div><div class="poster mockup" id="poster"><div class="poster-header"><span class="mini-mark">К·</span><span>КАЛИНИНГРАД<br>ТУРИСТИЧЕСКИЙ БРЕНД</span><span>01 / 04</span></div><div class="poster-image"><div class="poster-sun"></div><div class="poster-road"></div><div class="poster-tower"><i></i><i></i><i></i><i></i></div><span class="poster-coordinate">54°42′ N<br>20°30′ E</span><span class="poster-side">BALTIC SEA / RUSSIA</span></div><div class="poster-copy"><span class="poster-kicker">НАЙДИ СВОЙ МАРШРУТ</span><h3 data-bind="slogan">Ближе, чем кажется.</h3><p data-bind="name">КАЛИНИНГРАД</p><div class="poster-bottom"><span>МОРЕ · ИСТОРИЯ · ВПЕЧАТЛЕНИЯ<br><small>ПАЛИТРА: <b id="posterPalette">Балтийский минимализм</b> · ШРИФТ: <b id="posterFont">Manrope</b></small></span><b>↗</b></div></div></div></article>
+  <article class="mockup-wrap"><div class="mockup-caption"><span>ПОСТ ДЛЯ СОЦИАЛЬНЫХ СЕТЕЙ</span><span>1080 × 1080 PX</span></div><div class="social mockup" id="social"><div class="social-head"><span>К· / KGD</span><span>DISCOVER MORE</span></div><div class="social-art"><div class="social-ring"></div><div class="social-shape"></div><span>39°</span><small>BALTIC<br>MOOD</small></div><div class="social-copy"><h3 data-bind="name">КАЛИНИНГРАД</h3><p data-bind="slogan">Ближе, чем кажется.</p><div><span>ПРОЛОЖИ СВОЙ ПУТЬ<br><small>ПАЛИТРА: <b id="socialPalette">Балтийский минимализм</b> · ШРИФТ: <b id="socialFont">Manrope</b></small></span><b>↗</b></div></div></div></article></div>
+</div></section>
+
+<section class="section summary-section page-wrap" id="summary"><div class="section-label"><span>05 / ИТОГОВАЯ СВОДКА</span><span>BRAND GUIDELINES</span></div><div class="summary-heading"><h2>Твой Калининград.</h2><p>Основные положения туристического бренда и выбранные параметры фирменного стиля.</p></div><div class="summary-layout"><div class="summary-main"><span class="summary-eyebrow">DESTINATION BRAND / KGD</span><h3 data-bind="name">КАЛИНИНГРАД</h3><p class="summary-slogan" data-bind="slogan">Ближе, чем кажется.</p><p data-bind="description">Калининград — город неожиданных маршрутов, балтийского настроения и историй, которые хочется открывать.</p></div><div class="summary-details"><div><span>МИССИЯ И ЦЕЛЬ</span><p data-bind="mission">Создать современный узнаваемый образ Калининграда и повысить интерес к городу как к направлению для разнообразного отдыха.</p></div><div><span>ЦЕЛЕВАЯ АУДИТОРИЯ</span><p data-bind="audience">Любознательные путешественники, пары, семьи и самостоятельные туристы, интересующиеся культурой, архитектурой, гастрономией и природой.</p></div><div><span>ХАРАКТЕР</span><p data-bind="character">Открытый · свободный · самобытный</p></div><div><span>ВИЗУАЛЬНЫЕ ПАРАМЕТРЫ</span><p>Палитра: <b id="summaryPalette">Балтийский минимализм</b><br>Шрифт: <b id="summaryFont">Manrope</b><br>Композиция: <b id="summaryLayout">Редакционная</b><br>Размер текста: <b id="summaryFontSize">52 px</b></p><div class="summary-color-list" id="summaryColors" aria-label="Цвета выбранной палитры"></div></div></div></div>
+  <div class="summary-actions no-print"><button class="primary-button" id="printButton" type="button">Печать / сохранить PDF <span>↗</span></button><button class="secondary-button" id="copyButton" type="button">Скопировать описание <span>▣</span></button><button class="secondary-button" id="resetButton" type="button">Сбросить изменения <span>↺</span></button><span id="actionMessage" role="status"></span></div>
+</section>
+</main>
+<footer class="footer page-wrap"><a class="brand" href="#top"><span class="brand-mark">К<span>·</span></span><span class="brand-name">КАЛИНИНГРАД<small>ТУРИСТИЧЕСКИЙ БРЕНД</small></span></a><span>DESIGNED TO BE DISCOVERED · 2026</span><a href="#top">НАВЕРХ ↑</a></footer>
+<script type="module" src="app.js"></script>
+</body></html>
